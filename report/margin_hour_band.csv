@@ -1,0 +1,17 @@
+city,hour_band,orders,net_rev_po,rider_po,packaging_po,store_po,cm_po
+Bengaluru,00-04 night,10070,114.39,58.0,7.0,51.16,-1.77
+Bengaluru,04-12 morning,10267,138.7,34.0,7.0,0.0,97.7
+Bengaluru,12-18 afternoon,16608,139.93,34.0,7.0,0.0,98.93
+Bengaluru,18-24 evening,21804,137.98,35.82,7.0,0.0,95.16
+Gurugram,00-04 night,5239,112.68,58.0,7.0,98.34,-50.65
+Gurugram,04-12 morning,5413,139.12,34.0,7.0,0.0,98.12
+Gurugram,12-18 afternoon,8958,139.86,34.0,7.0,0.0,98.86
+Gurugram,18-24 evening,11399,139.25,35.83,7.0,0.0,96.42
+Hyderabad,00-04 night,5061,114.65,58.0,7.0,101.8,-52.14
+Hyderabad,04-12 morning,5523,137.94,34.0,7.0,0.0,96.94
+Hyderabad,12-18 afternoon,8818,138.84,34.0,7.0,0.0,97.84
+Hyderabad,18-24 evening,11240,139.5,35.82,7.0,0.0,96.68
+Mumbai,00-04 night,8973,113.01,58.0,7.0,57.42,-9.41
+Mumbai,04-12 morning,9342,138.62,34.0,7.0,0.0,97.62
+Mumbai,12-18 afternoon,15250,138.93,34.0,7.0,0.0,97.93
+Mumbai,18-24 evening,19761,139.15,35.83,7.0,0.0,96.31
