@@ -1,5 +1,0 @@
-duckdb
-pandas
-scipy
-pyarrow
-streamlit>=1.46
