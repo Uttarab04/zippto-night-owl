@@ -5,11 +5,13 @@ Put the dataset CSVs and `cost_sheet.json` in `data/raw/`, then:
 
     pip install -r requirements.txt
     python src/build.py
+    python src/experiment.py
 
 ## Outputs
 - `report/answers.md`: the 12 answers with queries
 - `report/data_quality.md`: cleaning steps and row counts
 - `report/margin_city.csv`, `report/margin_hour_band.csv`: unit economics
+- `report/experiment.md`: experiment readout
 - `report/ai_log.md`: AI judgment
 
 ## Judgement calls
