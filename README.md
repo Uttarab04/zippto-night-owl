@@ -24,6 +24,6 @@ Put the dataset CSVs and `cost_sheet.json` in `data/raw/`, then:
 - Night store cost: 16 night-enabled stores x 56 nights x Rs 2,300.
 
 ## Submission links
-- Live dashboard: PASTE_YOUR_LINK_HERE
+- Live dashboard: https://zippto-night-owl-jqjgw8m84hql5rpdztsi4g.streamlit.app/
 - Report: report/Zippto_report.pdf
 - CFO memo: report/CFO_memo.pdf
